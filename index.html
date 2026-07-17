@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hogartech Pinterest Automation</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a1a; background: #fff; }
+    header { background: #e60023; padding: 24px 40px; display: flex; align-items: center; gap: 16px; }
+    header h1 { color: #fff; font-size: 22px; font-weight: 700; }
+    header span { color: rgba(255,255,255,0.8); font-size: 14px; }
+    .hero { padding: 60px 40px 40px; max-width: 760px; margin: 0 auto; }
+    .hero h2 { font-size: 32px; font-weight: 700; color: #111; margin-bottom: 16px; }
+    .hero p { font-size: 17px; color: #444; line-height: 1.7; margin-bottom: 12px; }
+    .badge { display: inline-block; background: #fff3cd; color: #856404; font-size: 13px; padding: 6px 14px; border-radius: 20px; border: 1px solid #ffc107; margin-bottom: 32px; }
+    .section { max-width: 760px; margin: 0 auto; padding: 0 40px 40px; }
+    .section h3 { font-size: 20px; font-weight: 600; color: #111; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #e60023; }
+    .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 32px; }
+    .card { background: #f9f9f9; border-radius: 12px; padding: 20px; }
+    .card .icon { font-size: 28px; margin-bottom: 10px; }
+    .card h4 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .card p { font-size: 14px; color: #555; line-height: 1.5; }
+    ul { padding-left: 20px; }
+    ul li { font-size: 15px; color: #444; line-height: 1.8; }
+    .disclaimer { background: #f0f0f0; border-radius: 12px; padding: 20px 24px; margin-top: 16px; }
+    .disclaimer p { font-size: 14px; color: #555; line-height: 1.6; }
+    .disclaimer strong { color: #333; }
+    footer { background: #f5f5f5; padding: 24px 40px; text-align: center; margin-top: 40px; }
+    footer p { font-size: 13px; color: #888; }
+    footer a { color: #e60023; text-decoration: none; }
+    @media (max-width: 600px) {
+      .card-grid { grid-template-columns: 1fr; }
+      .hero, .section { padding-left: 20px; padding-right: 20px; }
+      header { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Hogartech Pinterest Automation</h1>
+  <span>by Hogartech</span>
+</header>
+<div class="hero">
+  <span class="badge">⚠️ This application is not endorsed by or affiliated with Pinterest</span>
+  <h2>Automated Pinterest Pin Publishing for Hogartech</h2>
+  <p>This application automates the creation and publication of Pinterest pins for the Hogartech Business account. It is a private, single-account tool — it does not serve third-party users.</p>
+  <p>Pins are generated from a Google Sheets content panel and published to the Hogartech Pinterest Business profile, which focuses on tech gadgets, smart home products, and gift ideas available on Amazon.es.</p>
+</div>
+<div class="section">
+  <h3>What this app does</h3>
+  <div class="card-grid">
+    <div class="card">
+      <div class="icon">📋</div>
+      <h4>Reads content from Google Sheets</h4>
+      <p>A private spreadsheet acts as the editorial calendar. Each row contains a product title, description, destination URL, and target board.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📌</div>
+      <h4>Creates pins via Pinterest API</h4>
+      <p>The app uses the Pinterest API v5 to create pins on the Hogartech Business account. One account only — no multi-user functionality.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🖼️</div>
+      <h4>Attaches product images</h4>
+      <p>Product images sourced from Amazon.es product pages are used as pin media. No Pinterest media is downloaded or stored.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🔗</div>
+      <h4>Links to Amazon affiliate pages</h4>
+      <p>Each pin links to an Amazon.es product page using an Amazon Associates affiliate tag. All pins include a clear affiliate disclosure in the description.</p>
+    </div>
+  </div>
+</div>
+<div class="section">
+  <h3>How Pinterest data is used</h3>
+  <ul>
+    <li>The app uses <strong>write-only access</strong> to create pins and read board IDs.</li>
+    <li>No Pinterest user data is collected, stored, or processed beyond what is necessary to publish pins.</li>
+    <li>No Pinterest content (pins, boards, user profiles) is downloaded, stored, or redistributed.</li>
+    <li>Pinterest API data is used exclusively to publish content to the Hogartech account. It is never sold, shared, or transferred to any third party.</li>
+    <li>If the Pinterest connection is revoked, all API tokens are deleted immediately and no Pinterest-derived data is retained.</li>
+  </ul>
+</div>
+<div class="section">
+  <h3>Affiliate disclosure</h3>
+  <div class="disclaimer">
+    <p>Hogartech participates in the Amazon Associates affiliate program. Pins published through this application may include Amazon.es affiliate links. A clear disclosure — <em>"Como Afiliado de Amazon gano por las compras que califican"</em> — is included in every pin description that contains an affiliate link.</p>
+    <p style="margin-top:10px;"><strong>This application is not endorsed by, affiliated with, or sponsored by Pinterest.</strong> Pinterest is a trademark of Pinterest, Inc.</p>
+  </div>
+</div>
+<div class="section">
+  <h3>Contact</h3>
+  <p style="font-size:15px;color:#444;">For questions about this application or its data practices, contact: <strong>hogartech.info@gmail.com</strong></p>
+  <p style="margin-top:10px;font-size:15px;color:#444;">Privacy Policy: <a href="/hogartech-pinterest/privacy" style="color:#e60023;">View Privacy Policy</a></p>
+</div>
+<footer>
+  <p>Hogartech Pinterest Automation · Private use only · <a href="/hogartech-pinterest/privacy">Privacy Policy</a> · Not affiliated with Pinterest, Inc.</p>
+</footer>
+</body>
+</html>
